@@ -1,0 +1,16 @@
+version: "1.0.0"
+description: "UART protocol parser and message builder for MicRadar R60 60GHz radar modules"
+url: "https://github.com/mindelllo/micradar_r60_uart_protocol"
+repository: "https://github.com/mindelllo/micradar_r60_uart_protocol.git"
+issues: "https://github.com/mindelllo/micradar_r60_uart_protocol/issues"
+license: "MIT"
+maintainers:
+  - "mindelllo"
+tags:
+  - radar
+  - uart
+  - protocol
+  - sleep
+  - fall-detection
+dependencies:
+  idf: ">=5.2"

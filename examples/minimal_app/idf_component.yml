@@ -1,0 +1,4 @@
+dependencies:
+  mindelllo/micradar_r60_uart_protocol:
+    version: "*"
+    override_path: "../.."
